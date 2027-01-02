@@ -12,4 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0d49c954510938d40aa32c6045e3972a, type: 3}
   m_Name: L3
   m_EditorClassIdentifier: Assembly-CSharp::PieceShape
-  cells: []
+  cells:
+  - {x: 0, y: 0}
+  - {x: 1, y: 0}
+  - {x: 0, y: 1}
